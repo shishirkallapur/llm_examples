@@ -1,0 +1,1 @@
+This jupyter notebook has re-implementation of micrograd as setup by Andrej Karpathy. The goal was to learn backpropogation at a more fundamental level.
